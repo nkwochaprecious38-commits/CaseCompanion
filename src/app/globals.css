@@ -4,10 +4,18 @@
   --color-navy: #03235a;
   --color-brand: #00ab8e;
   --color-paper: #fbfbf9;
+  --color-olive: #2c341c;
+  --color-cream: #fffdf5;
+  --color-ink: #1d1d1d;
+  --color-wine: #48202b;
+  --color-sand: #ede8d5;
+  --color-coral: #ff7860;
+  --font-display: "Newsreader Variable", Georgia, serif;
+  --font-geist: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 body { background: var(--color-paper); color: #16203a; font-family: ui-sans-serif, system-ui, sans-serif; }
-h1, h2, h3 { color: var(--color-navy); }
+@layer base { h1, h2, h3 { color: var(--color-navy); } }
 
 @layer components {
   .btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-semibold transition disabled:opacity-60 cursor-pointer; }
@@ -19,3 +27,34 @@ h1, h2, h3 { color: var(--color-navy); }
   .card { @apply rounded-xl border border-slate-200 bg-white p-5; }
   .chip { @apply inline-block rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-700 capitalize; }
 }
+
+/* Marketing site */
+.mk { font-family: var(--font-geist); background: var(--color-cream); color: var(--color-ink); overflow-x: clip; }
+.mk h1, .mk h2, .mk h3 { color: inherit; font-family: var(--font-display); font-weight: 350; font-optical-sizing: auto; }
+.display { font-family: var(--font-display); font-weight: 350; }
+@layer components {
+  .h-hero { font-size: clamp(42px, 5vw, 72px); line-height: 1; letter-spacing: -2px; }
+  .h-xl { font-size: clamp(36px, 4vw, 56px); line-height: 1; letter-spacing: -1px; }
+  .h-lg { font-size: clamp(32px, 3.4vw, 48px); line-height: 1.08; letter-spacing: -1px; }
+  .h-st { font-size: clamp(27px, 2.8vw, 40px); line-height: 1.1; letter-spacing: -0.5px; }
+  .h-sm { font-size: 24px; line-height: 28px; }
+  .eyebrow { @apply text-[13px] uppercase opacity-80; }
+  .wrap { @apply px-5 md:px-10; }
+  .sec { @apply relative isolate overflow-hidden py-16 md:py-[120px]; }
+  .mbtn { @apply inline-flex items-center justify-center rounded-xl px-6 py-4 text-base leading-6 font-medium transition cursor-pointer; }
+  .mbtn-light { @apply bg-cream text-ink hover:bg-white; }
+  .mbtn-line { @apply border border-cream/20 bg-cream/5 text-cream hover:bg-cream/15; }
+  .mbtn-dark { @apply bg-ink text-cream hover:bg-black; }
+  .more { @apply inline-block border-b border-current pb-1 text-[15px] font-medium hover:opacity-70; }
+}
+.glow { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(40px); }
+.glow-hero { background: radial-gradient(42% 34% at 94% 26%, #dfa5ff 0 35%, transparent 100%), radial-gradient(40% 46% at 72% 34%, #f391b4 0 25%, transparent 100%), radial-gradient(34% 44% at 60% 42%, rgb(150 100 20 / .55), transparent 100%); }
+.glow-light { background: radial-gradient(45% 45% at 92% 45%, #dfa5ff 0 30%, transparent 100%), radial-gradient(48% 55% at 80% 70%, rgb(255 140 120 / .55), transparent 100%), radial-gradient(30% 40% at 66% 60%, rgb(255 210 140 / .5), transparent 100%); }
+.glow-wine { background: radial-gradient(30% 30% at 4% 32%, #ff7860 0 30%, transparent 100%), radial-gradient(30% 40% at 0% 68%, rgb(223 165 255 / .75), transparent 100%); }
+.glow-cta { background: radial-gradient(30% 45% at 92% 12%, #ff7f70 0 25%, transparent 100%), radial-gradient(45% 60% at 100% 70%, rgb(223 165 255 / .75), transparent 100%), radial-gradient(40% 50% at 70% 85%, rgb(240 120 140 / .45), transparent 100%); }
+.glow-left { background: radial-gradient(40% 28% at 0% 22%, rgb(223 165 255 / .8), transparent 100%), radial-gradient(40% 40% at 18% 30%, rgb(255 140 130 / .45), transparent 100%); }
+.tile { background: radial-gradient(60% 55% at 0% 45%, #dfa5ff, transparent), radial-gradient(70% 60% at 0% 100%, #ff7860, transparent), radial-gradient(50% 40% at 0% 0%, #b06a5a, transparent), #2c341c; }
+.tile-green { background: radial-gradient(60% 40% at 15% 55%, #a8e8c0, transparent), radial-gradient(90% 25% at 50% 25%, #7c9c62, transparent), #2c341c; }
+.marquee { animation: marquee 40s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }

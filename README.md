@@ -3,11 +3,14 @@
 Case management and AI drafting for plaintiff law firms. Next.js, TypeScript, Tailwind, Supabase, Gemini, Stripe.
 
 ## Status
-- Built: sign up / sign in / sign out / password reset, protected routes, intake (with public web form and AI scoring),
-  cases, documents, chronology, damages, demand and discovery drafting, case assistant, communications log,
-  deadlines, tasks, analytics, notifications, settings, billing and usage limits.
-- **Not yet built:** the full marketing website. `/` is an interim entry page until the reference design has been audited.
-- Not included: multi-user firm accounts, telephone/voice intake, case-law research, third-party integrations.
+- Application: authentication, intake, cases, documents, chronology, damages, drafting, case assistant, communications,
+  deadlines, analytics, notifications, settings, billing and usage limits.
+- Website: home, platform, pricing, 14 solution pages, 5 practice areas, 2 comparisons, 5 guides, company, security and legal pages,
+  modelled on the layout of eve.legal with original copy.
+- Deliberately not reproduced: the reference's article, webinar, newsletter and case-study archive; careers, press, referral,
+  SLA, DPA and SMS terms pages; customer testimonials, client logos, ratings and certifications.
+- Not built: multi-user firm accounts, voice intake, case-law research, third-party CRM or phone integrations.
+- Terms and Privacy pages are drafts that need legal review.
 
 ## Setup
 1. Run `supabase/migrations/0001_casecompanion.sql` in the Supabase SQL editor.

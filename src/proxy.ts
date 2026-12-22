@@ -30,4 +30,4 @@ export async function proxy(req: NextRequest) {
   return res;
 }
 
-export const config = { matcher: ["/((?!_next/static|_next/image|api/|intake-form|.*\\.(?:png|svg|jpg|ico)$).*)"] };
+export const config = { matcher: ["/((?!_next/static|_next/image|api/|intake-form|sitemap.xml|robots.txt|.*\\.(?:png|svg|jpg|ico)$).*)"] };

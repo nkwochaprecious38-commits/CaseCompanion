@@ -8,5 +8,8 @@ export const DRAFT_KINDS = {
   records_request: "Medical records request",
   client_update: "Client status update",
   complaint: "Complaint outline",
+  medical_overview: "Medical overview",
+  case_audit: "Case file audit (gaps and next actions)",
+  trial_prep: "Trial and deposition preparation outline",
 } as const;
 export const money = (cents: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(cents / 100);
