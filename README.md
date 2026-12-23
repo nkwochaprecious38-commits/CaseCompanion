@@ -45,6 +45,7 @@ on conflict (user_id) do update set plan = excluded.plan, status = 'active', cur
 ## Deploy on Hostinger
 Use a plan with Node.js web apps (or a VPS). Import this GitHub repository, choose Next.js, Node 22,
 build command `npm run build`, start command `npm start`, and add the variables above. Use HTTPS.
+The build uses Webpack because Turbopack cannot run on hosts with an older system library (glibc below 2.29).
 
 ## Tests
 `supabase/tests/` checks row level security and usage limits on a plain local Postgres:
