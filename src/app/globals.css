@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy: #03235a;
-  --color-brand: #00ab8e;
-  --color-paper: #fbfbf9;
+  --color-navy: #2c341c;
+  --color-brand: #66793b;
+  --color-paper: #fffdf5;
   --color-olive: #2c341c;
   --color-cream: #fffdf5;
   --color-ink: #1d1d1d;
@@ -14,7 +14,7 @@
   --font-geist: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
-body { background: var(--color-paper); color: #16203a; font-family: ui-sans-serif, system-ui, sans-serif; }
+body { background: var(--color-paper); color: #1d1d1d; font-family: ui-sans-serif, system-ui, sans-serif; }
 @layer base { h1, h2, h3 { color: var(--color-navy); } }
 
 @layer components {

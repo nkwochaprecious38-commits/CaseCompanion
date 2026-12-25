@@ -20,7 +20,7 @@ export default async function Billing() {
         <p className="font-semibold">{plan ? `${plan.name} plan` : "Free trial"}</p>
         {plan && sub?.current_period_end && <p className="text-sm text-slate-500">Current period ends {sub.current_period_end.slice(0, 10)}</p>}
         <p className="mt-2 text-sm">{count ?? 0} of {limit} AI actions used{plan ? " this month" : ""}.</p>
-        <progress className="mt-1 h-2 w-full accent-[#00ab8e]" value={count ?? 0} max={limit} />
+        <progress className="mt-1 h-2 w-full accent-brand" value={count ?? 0} max={limit} />
       </div>
       <div className="grid gap-4 md:grid-cols-3">{PLANS.map((p) => (
         <div key={p.id} className={`card flex flex-col ${plan?.id === p.id ? "border-2 border-brand" : ""}`}>

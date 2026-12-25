@@ -17,7 +17,7 @@ export function ActionForm({ action, children, className = "space-y-4" }: {
     <form action={run} className={className}>
       {children}
       {state.error && <p role="alert" className="col-span-full rounded-lg bg-red-50 p-3 text-sm text-red-700">{state.error}</p>}
-      {state.message && <p role="status" className="col-span-full rounded-lg bg-teal-50 p-3 text-sm text-teal-800">{state.message}</p>}
+      {state.message && <p role="status" className="col-span-full rounded-lg bg-brand/10 p-3 text-sm text-navy">{state.message}</p>}
     </form>
   );
 }
